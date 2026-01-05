@@ -1,0 +1,308 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: Roboto, Arial, sans-serif;
+  background-color: #f1f3f6;
+  color: #212121;
+}
+
+/* ================= HEADER (Flipkart style) ================= */
+header {
+  background-color: #2874f0;
+  color: white;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+header h1 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+header input {
+  width: 300px;
+  padding: 8px 12px;
+  border-radius: 2px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.cart-btn {
+  background-color: #ff9f00;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  font-weight: 600;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.cart-btn:hover {
+  background-color: #fb641b;
+}
+
+/* ================= PRODUCT GRID ================= */
+.brand-container {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* ================= PRODUCT CARD ================= */
+.brand-card {
+  background-color: #ffffff;
+  border-radius: 2px;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.brand-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
+/* IMAGE */
+.brand-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+/* TEXT */
+.brand-card h3 {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.brand-card h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #388e3c;
+  margin-bottom: 8px;
+}
+
+/* BUTTON */
+.brand-card button {
+  background-color: #2874f0;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.brand-card button:hover {
+  background-color: #1b5fd1;
+}
+
+/* ================= CART PAGE ================= */
+.cart-box {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 2px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.cart-box h2 {
+  margin-bottom: 10px;
+}
+
+.cart-box ul {
+  list-style: none;
+  margin-bottom: 10px;
+}
+
+.cart-box li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-box h3 {
+  margin-top: 10px;
+}
+
+.cart-box button {
+  margin-top: 10px;
+  background-color: #fb641b;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 2px;
+}
+
+/* ================= ADDRESS FORM ================= */
+.address-box {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 2px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.address-box h2 {
+  margin-bottom: 12px;
+}
+
+.address-box input,
+.address-box textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  font-size: 14px;
+}
+
+.address-box textarea {
+  resize: none;
+  height: 80px;
+}
+
+.address-box button {
+  background-color: #fb641b;
+  color: white;
+  border: none;
+  padding: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  header input {
+    width: 100%;
+  }
+}
+.cart-btn {
+  position: relative;
+}
+
+.cart-count {
+  background: #ff6161;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+  position: absolute;
+  top: -6px;
+  right: -8px;
+}
+/* Header action buttons container */
+.header-actions {
+  display: flex;
+  gap: 24px; /* 👈 3–4 space gap */
+  align-items: center;
+}
+
+/* Common button style (Orders + Cart) */
+.nav-btn {
+  background-color: #ff9f00;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  font-weight: 600;
+  border-radius: 2px;
+  cursor: pointer;
+  position: relative;
+}
+
+.nav-btn:hover {
+  background-color: #fb641b;
+}
+
+/* Cart count badge */
+.cart-count {
+  background: #ff6161;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+  position: absolute;
+  top: -6px;
+  right: -8px;
+}
+.back-btn {
+  background: transparent;
+  border: none;
+  color: #2874f0;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.order-card {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+}
+
+.order-card button {
+  margin-right: 10px;
+  margin-top: 6px;
+}
+/* ================= FOOTER ================= */
+.footer {
+  background-color: #172337;
+  color: white;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  padding: 30px;
+  gap: 20px;
+}
+
+.footer-top h4 {
+  margin-bottom: 10px;
+  color: #878787;
+  font-size: 13px;
+}
+
+.footer-top p {
+  margin: 4px 0;
+  cursor: pointer;
+}
+
+.footer-top p:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  border-top: 1px solid #454d5e;
+  text-align: center;
+  padding: 12px;
+  font-size: 13px;
+  color: #ccc;
+}
